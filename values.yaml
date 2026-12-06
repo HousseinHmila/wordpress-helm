@@ -4,7 +4,7 @@ namespaces:
 deployment:
   - app: wordpress
     namespace: poly
-    replicas: 2
+    replicas: 1
     volumes:
       - name: wordpress-persistent-storage
         persistentVolumeClaim:
